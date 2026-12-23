@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allen Peter, AI developer in Mumbai</title>
+<meta name="description" content="Allen Peter is an AI developer and computer engineering student in Mumbai who builds software that listens to Indian languages and answers in them.">
+<meta property="og:title" content="Allen Peter, AI developer in Mumbai">
+<meta property="og:description" content="Voice agents, speaking avatars and machine learning, built for Indian languages.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8'/%3E%3Cpath d='M8 24 16 7l8 17' fill='none' stroke='%23ff5a36' stroke-width='4.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400..600&family=Anek+Devanagari:wght@400..700&family=Anek+Tamil:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<nav class="dock" aria-label="Main">
+  <a href="#work">Work</a>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top">
+    <canvas id="waves" aria-hidden="true"></canvas>
+    <div class="wrap hero-in">
+      <div>
+        <p class="mono" data-in>AI developer, Mumbai</p>
+        <h1><span class="line"><span>Allen</span></span><span class="line"><span>Peter</span></span><a class="round go" href="#work" aria-label="See my work"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h1>
+        <p class="lead" data-in>I build software that listens to Indian languages and answers in them.</p>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="images/allen.webp" width="967" height="1187" alt="Allen Peter sitting cross-legged in a round armchair, in glasses and a dark striped shirt, looking to the side" fetchpriority="high">
+    </div>
+  </section>
+
+  <section class="about wrap" id="about" aria-labelledby="about-h">
+    <h2 class="mono" id="about-h" data-in>[ About ]</h2>
+    <p class="statement" id="statement">I’m a computer engineering student who makes AI useful out loud. I’ve built voice agents for paint dealers, a Marathi guide to government schemes, and avatars whose lips match what they say.</p>
+    <div class="reach" data-in>
+      <a class="btn" href="mailto:peterallen833@gmail.com?subject=Hello%20Allen">Get in touch</a>
+      <a class="round" href="https://github.com/allen1407" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.500M15 21v-3.500c0-1 .1-1.400-.5-2 2.800-.3 5.500-1.400 5.500-6a4.600 4.600 0 0 0-1.300-3.200 4.200 4.200 0 0 0-.1-3.200s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.200 4.200 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2V21"/></svg></a>
+      <a class="round" href="https://www.linkedin.com/in/allen-peter-469999354" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 10v9M5 5.500v.01M10 19v-9M10 14a4 4 0 0 1 9 0v5"/></svg></a>
+    </div>
+    <dl class="facts">
+      <div data-in><dt>3 h to 2 min</dt><dd>One process at Kansai Nerolac, before and after I automated it</dd></div>
+      <div data-in><dt>23+</dt><dd>Automated systems built during that internship</dd></div>
+      <div data-in><dt>IEEE 2026</dt><dd>Published paper on drug solubility, as primary author</dd></div>
+    </dl>
+  </section>
+
+  <section class="work dark" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 class="title" id="work-h" data-in>Selected<br>works</h2>
+
+      <article class="talk" id="talk" data-in>
+        <div class="stage" id="stage">
+          <img src="images/avatar.webp" alt="A realistic 3D man, shown from the shoulders up" width="900" height="1000">
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="talk-text">
+          <h3>An avatar that speaks Indian languages</h3>
+          <p>Most lip-sync is tuned for English. My open-source library, indic-viseme, turns text in Indian scripts into nine mouth shapes with timing. Type a word and the avatar says it.</p>
+          <form id="sayForm">
+            <label class="sr" for="word">Word for the avatar to say</label>
+            <input id="word" type="text" value="வணக்கம்" maxlength="28" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <button class="btn hot" type="submit">Say it</button>
+          </form>
+          <div class="chips">
+            <button type="button" lang="ta" data-word="வணக்கம்">வணக்கம்</button>
+            <button type="button" lang="hi" data-word="नमस्ते">नमस्ते</button>
+            <button type="button" lang="mr" data-word="मुंबई">मुंबई</button>
+            <button type="button" data-word="Allen Peter">Allen Peter</button>
+          </div>
+          <ol class="track" id="track" aria-label="Mouth shapes in order"></ol>
+          <p class="links"><a href="https://github.com/allen1407/indic-phoneme-visemes">View the code</a></p>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card" data-in>
+          <header><h3><a href="https://seva-sakhi-unified.vercel.app">Seva Sakhi</a></h3><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></header>
+          <p>A Marathi voice assistant for government schemes, built with a team. It checks forms, registers grievances and explains official letters aloud.</p>
+          <div class="pic"><img src="images/seva-sakhi.webp" width="1600" height="1000" loading="lazy" alt="Seva Sakhi home page"></div>
+          <footer><span>FastAPI</span><span>Sarvam</span><span>Bhashini</span><a href="https://github.com/allen1407/seva-sakhi-unified">Code</a></footer>
+        </article>
+        <article class="card" data-in>
+          <header><h3><a href="https://shankh-school-one.vercel.app">Shankh School</a></h3><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></header>
+          <p>Three-minute money stories for ages 13 to 18. Students decide what happens, then see what it cost on a receipt.</p>
+          <div class="pic"><img src="images/shankh-school.webp" width="1600" height="1000" loading="lazy" alt="Shankh School home page with a conch and a lotus character"></div>
+          <footer><span>Web app</span><span>Financial literacy</span></footer>
+        </article>
+        <article class="card" data-in>
+          <header><h3>Dealer voice agent</h3></header>
+          <p>Kansai Nerolac dealers report a problem by speaking in their own language, and the team receives a short written report.</p>
+          <div class="pic call">
+            <blockquote lang="hi">“बीस लीटर की चार बाल्टियाँ कम आई हैं, और दो के ढक्कन टूटे हुए हैं।”</blockquote>
+            <dl><div><dt>Problem</dt><dd>Short delivery, damaged lids</dd></div><div><dt>Quantity</dt><dd>4 pails missing, 2 damaged</dd></div></dl>
+            <small>Example complaint</small>
+          </div>
+          <footer><span>Flask</span><span>Speech-to-text</span><span>Azure</span></footer>
+        </article>
+        <article class="card" data-in>
+          <header><h3><a href="https://fraud-detection-sentinel.vercel.app">Sentinel</a></h3><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></header>
+          <p>Two models score each card payment, SHAP shows why, and uncertain cases go to a person.</p>
+          <div class="pic"><img src="images/sentinel.webp" width="1600" height="1000" loading="lazy" alt="Sentinel fraud dashboard"></div>
+          <footer><span>Keras</span><span>SHAP</span><span>Streamlit</span><a href="https://github.com/allen1407/fraud-detection-system">Code</a></footer>
+        </article>
+        <article class="card" data-in>
+          <header><h3>SMILES to Solubility</h3></header>
+          <p>My IEEE paper: a pipeline that reads a molecule as text and predicts how well it dissolves.</p>
+          <div class="pic molecule">
+            <svg viewBox="-75 -155 290 225" role="img" aria-label="Structure of aspirin">
+              <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M0-50 43-25 43 25 0 50-43 25-43-25Z"/><path d="M34-19V19M0 39-34 19M-34-19 0-39"/><path d="M0-50V-100M-2-96.5-33-114.5M2-103.5-29-121.5M0-100 29-117M43-25 74-43M98-43 129-25M125-25V10M133-25V10M129-25 172-50"/></g>
+              <g font-size="25" font-weight="700" text-anchor="middle" fill="#ff5a36"><text x="-46" y="-119">O</text><text x="51" y="-117">OH</text><text x="86" y="-41">O</text><text x="129" y="35">O</text></g>
+            </svg>
+            <code>CC(=O)Oc1ccccc1C(=O)O</code>
+          </div>
+          <footer><span>scikit-learn</span><span>Random Forest</span><span>CI/CD</span></footer>
+        </article>
+        <article class="card" data-in>
+          <header><h3><a href="https://github.com/allen1407/ieee-paper-generator">IEEE Paper Generator</a></h3><span class="round" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></header>
+          <p>An open-source Claude skill that turns a code repo into an IEEE paper, with references it has checked.</p>
+          <div class="pic"><img src="images/ieee-paper.webp" width="1700" height="721" loading="lazy" alt="Three pages of a generated IEEE paper"></div>
+          <footer><span>Claude skill</span><span>Word</span><span>LaTeX</span></footer>
+        </article>
+      </div>
+
+      <h3 class="mono also" data-in>[ Also built ]</h3>
+      <ul class="rows">
+        <li data-in><strong>Financial forensic agent</strong><span>MCP server that lets an LLM agent investigate financial records</span></li>
+        <li data-in><strong><a href="https://pulse-analytics-seven.vercel.app">Pulse Analytics</a></strong><span>Sessions, journeys and click heatmaps for any site</span></li>
+        <li data-in><strong><a href="https://github.com/allen1407/student-certificate-verification">Health Passport</a></strong><span>Medical records shared by consent through smart contracts, for RUBIX’26</span></li>
+        <li data-in><strong>PlateVerse</strong><span>Scan a QR code and see a dish in 3D before ordering</span></li>
+        <li data-in><strong>InfinityPool and college websites</strong><span>Design, financial APIs and an online payment gateway</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <p><span>Voice agents<i></i>Lip-sync<i></i>Machine learning<i></i>RAG<i></i></span><span>Voice agents<i></i>Lip-sync<i></i>Machine learning<i></i>RAG<i></i></span></p>
+    <p><span>தமிழ்<i></i>हिन्दी<i></i>मराठी<i></i>English<i></i>WebAR<i></i>Python<i></i></span><span>தமிழ்<i></i>हिन्दी<i></i>मराठी<i></i>English<i></i>WebAR<i></i>Python<i></i></span></p>
+  </div>
+
+  <section class="log wrap" id="experience" aria-labelledby="exp-h">
+    <h2 class="mono" id="exp-h" data-in>[ Experience ]</h2>
+    <article data-in>
+      <div><h3>IT/SAP Support Intern, Digital Team</h3><p class="org">Kansai Nerolac Paints, Mumbai</p>
+      <p>Built more than 23 automated systems across Microsoft 365, Power Platform and SAP HANA, deployed the dealer voice agent, and contributed to a self-service portal in Power Pages.</p></div>
+      <p class="mono">Jun to Jul 2026</p>
+    </article>
+    <article data-in>
+      <div><h3>Software Engineering Intern</h3><p class="org">InfinityPool Finnotech</p>
+      <p>Built the Python APIs behind a multilingual AR finance chatbot, designed its 3D avatar in Blender and Unity, and mapped speech sounds to mouth shapes for live lip-sync.</p></div>
+      <p class="mono">Jun 2025 to Apr 2026</p>
+    </article>
+    <article data-in>
+      <div><h3>Machine Learning Intern</h3><p class="org">IISER Mohali</p>
+      <p>Built and evaluated models on research data.</p></div>
+      <p class="mono">15 days</p>
+    </article>
+  </section>
+
+  <section class="log wrap" id="education" aria-labelledby="edu-h">
+    <h2 class="mono" id="edu-h" data-in>[ Education ]</h2>
+    <article data-in>
+      <div><h3>B.Tech in Computer Engineering</h3><p class="org">Fr. C. Rodrigues Institute of Technology, Vashi</p>
+      <p>Treasurer of the Computer Society of India chapter, 2025 to 2026.</p></div>
+      <p class="mono">2023 to 2027</p>
+    </article>
+    <article data-in>
+      <div><h3>Sparkathon ideathon</h3><p>First prize in 2025–26, after finishing runner-up the year before.</p></div>
+      <p class="mono">2024 to 2026</p>
+    </article>
+    <article data-in>
+      <div><h3>Best Mini Project Award</h3></div>
+      <p class="mono">2024 to 2025</p>
+    </article>
+  </section>
+
+  <section class="skills" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <h2 class="mono" id="skills-h" data-in>[ Skills ]</h2>
+      <p class="statement still" data-in>I work mostly in Python, from the model to the API, and in React when it needs a face.</p>
+    </div>
+    <ul class="pit" id="pit">
+      <li>Python</li><li>FastAPI</li><li>Flask</li><li>OpenAI APIs</li><li>RAG</li><li>MCP</li><li>Tool calling</li><li>NLP</li><li>Speech-to-text</li><li>scikit-learn</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>MySQL</li><li>Unity</li><li>Blender</li><li>Three.js</li><li>WebAR</li><li>Docker</li><li>Azure</li><li>GCP</li><li>GitHub Actions</li><li>Power Platform</li><li>SAP HANA</li><li>Figma</li><li>Java</li><li>C++</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="contact dark" id="contact">
+  <div class="wrap">
+    <p class="mono" data-in>[ Contact ]</p>
+    <div class="lets">
+      <h2 data-in>Let’s<br>talk.</h2>
+      <svg id="squiggle" viewBox="0 0 200 400" aria-hidden="true"><path pathLength="1" d="M70 5C160 70 180 130 110 190S10 280 130 395"/></svg>
+    </div>
+    <div class="contact-row">
+      <p class="mono" data-in>I graduate in 2027. Open to AI and software roles, and freelance web projects.</p>
+      <a class="mail" data-in href="mailto:peterallen833@gmail.com?subject=Hello%20Allen">peterallen833@gmail.com</a>
+      <p class="ends" data-in><a href="https://www.linkedin.com/in/allen-peter-469999354">LinkedIn</a><a href="https://github.com/allen1407">GitHub</a></p>
+    </div>
+  </div>
+</footer>
+<a class="round top" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<script type="module" src="script.js"></script>
+</body>
+</html>
