@@ -163,7 +163,7 @@ export async function createAvatar(canvas, { onShape = () => {}, calm = false } 
   }).observe(canvas);
 
   return {
-    // seconds: how long the word should take, so the mouth can match a voice
+    // seconds: how long the word should take, start to finish
     speak({ kfs, duration }, seconds) {
       frames = kfs; end = duration; shown = -1; start = performance.now(); speed = duration / seconds;
     },

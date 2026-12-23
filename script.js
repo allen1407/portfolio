@@ -112,36 +112,21 @@ if (!calm && matchMedia('(hover:hover)').matches) {
       return li;
     }));
   }
-  async function speak(aloud) {
+  // Silent on purpose: only the mouth moves
+  async function speak() {
     await build();
     if (!avatar || !said?.kfs.length) return;
-    const clip = said, seconds = Math.max(0.9, clip.duration * 1.35);
-    if (calm) avatar.hold(clip.kfs.find((k) => /[ABCF]$/.test(k.v))?.v ?? clip.kfs[0].v);
-    if (!window.speechSynthesis || !aloud) return calm || avatar.speak(clip, seconds);
-    // Only voices installed on the device, so what people type never leaves it
-    const lang = document.activeElement?.lang || lib.languageOf(input.value);
-    const find = (l) => speechSynthesis.getVoices().find((v) => v.localService && v.lang.toLowerCase().startsWith(l));
-    const voice = find(lang) || find(lib.languageOf(input.value));
-    speechSynthesis.cancel();
-    if (!voice) return calm || avatar.speak(clip, seconds);
-    const u = new SpeechSynthesisUtterance(input.value);
-    u.voice = voice; u.lang = voice.lang; u.rate = 0.85;
-    if (!calm) {
-      let begun = false;
-      const go = () => { if (!begun) { begun = true; avatar.speak(clip, seconds); } };
-      u.onstart = go; setTimeout(go, 600);
-    }
-    speechSynthesis.speak(u);
+    if (calm) avatar.hold(said.kfs.find((k) => /[ABCF]$/.test(k.v))?.v ?? said.kfs[0].v);
+    else avatar.speak(said, Math.max(0.9, said.duration * 1.35));
   }
-  window.speechSynthesis?.getVoices();
   let wait;
-  input.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(() => speak(false), 450); });
-  $('#sayForm').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(wait); speak(true); });
-  chips.forEach((c) => c.addEventListener('click', () => { input.value = c.dataset.word; c.focus(); speak(true); }));
+  input.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(speak, 450); });
+  $('#sayForm').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(wait); speak(); });
+  chips.forEach((c) => c.addEventListener('click', () => { input.value = c.dataset.word; c.focus(); speak(); }));
   build();
   let ready;
   new IntersectionObserver(([e], o) => { if (e.isIntersecting) { o.disconnect(); ready = load(); } }, { rootMargin: '900px' }).observe(stage);
-  new IntersectionObserver(async ([e], o) => { if (e.isIntersecting) { o.disconnect(); await ready; speak(false); } }, { threshold: 0.55 }).observe(stage);
+  new IntersectionObserver(async ([e], o) => { if (e.isIntersecting) { o.disconnect(); await ready; speak(); } }, { threshold: 0.55 }).observe(stage);
 }
 
 // ---------- Skills fall into a pile you can throw around ----------
